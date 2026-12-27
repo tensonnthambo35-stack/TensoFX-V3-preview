@@ -1,5 +1,5 @@
 
-# TensoFX
+# TensoFX 
 ### Autonomous Forex Trading Intelligence and Execution System
 
 **Turning market data into structured trading intelligence.**
